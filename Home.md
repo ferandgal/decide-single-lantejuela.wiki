@@ -1,8 +1,6 @@
-Repositorio perteneciente al grupo EGC-LANTEJUELA conformado por los integrantes:
-* Juan Manuel García Criado
-* Miguel Molina Rubio
+#Repositorio perteneciente al grupo EGC-LANTEJUELA conformado por los integrantes:# #
 
-Documentación general del grupo EGC-LANTEJUELA:
+Documentación general del grupo:
 
 - [Diario del equipo general]
 - Documentación sobre la [Integración entre repositorios]
