@@ -1,5 +1,5 @@
-**Repositorio perteneciente al grupo EGC-LANTEJUELA conformado por los integrantes:
-**
+**Repositorio perteneciente al grupo EGC-LANTEJUELA conformado por los integrantes:**
+
 Documentación general del grupo:
 
 - [Diario del equipo general](https://github.com/ferandgal/decide-single-lantejuela/wiki/Diario-del-equipo)
