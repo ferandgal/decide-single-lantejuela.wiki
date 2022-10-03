@@ -44,16 +44,3 @@ que queremos crear.
 Closes #4
 
 ------------------------------------------------------------------------------
-
-Nota: esta plantilla se ha establecido también para que de forma automática cuando se realiza un commit aparezca para rellenarla. Para hacer uso de ella debe de ejecutar los siguiente comandos para establecer la plantilla y para que modificar el mensaje sea más fácil (sólo la primera vez):
-```shell
-git config --global commit.template ./.gitmessage.txt
-```
-```shell
-git config --global core.editor "gedit -s"
-```
-Y posteriormente el siguiente:
-```shell
-git commit
-```
-Una vez guardado el archivo y cerrardo se realiza de forma automática dicho commit, ya sólo quedaría realizar un push.
