@@ -1,4 +1,4 @@
-# Sin plantilla
+## Sin plantilla
 Se comenzará creando una nota en la columna "To do" en el tablero Kanban. Dicha nota tendrá un título descriptivo de la tarea a realizar y debe comenzar por un verbo en infinitivo o por un sustantivo y terminará sin punto.
 
 Una vez creada, se convertirá a issue dándole desde los ajustes de la propia nota. En este proceso se nos pedirá una descripción, esta descripción es opcional y se rellenará en caso de que el título propuesto no sea lo suficientemente descriptivo (por la limitación de longitud), en caso de que fuera necesaria se comenzará con un verbo en infinitivo y se terminará con un punto.
