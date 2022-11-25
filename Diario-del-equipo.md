@@ -101,3 +101,19 @@ Reunión rutinaria de cada Miércoles para hacer un seguimiento de los integrant
 
 ## DETALLES:
 De nuevo otra reunión rutinaria que realizamos cada Miércoles. No ha tenido una duración muy larga que digamos, puesto que hemos resuelto un problema en el sistema de uno de los integrantes y hemos comprobado que las tareas siguen avanzando. Seguimos trabajando de cara a la siguiente entrega.
+
+
+# REUNIÓN 008 EVOLUCIÓN Y GESTIÓN DE LA CONFIGURACIÓN
+
+## FECHA: Miércoles, 23 de Noviembre de 2022
+
+## ASISTENTES:
+* Fernando Andrés Galindo
+* Juan Manuel García Criado
+* Miguel Molina Rubio
+* Francisco Murillo Prior
+* José Manuel Ruiz Pérez
+* Francisco José Vargas Castro
+
+## DETALLES:
+En la reunión de hoy hemos recogido algunos de los conflictos que teníamos en cuanto a votaciones, modelos y gráficas sobre las que estamos trabajando. Cabe destacar también un error en actions seguramente debido a no hacer el migrate en orden el orden lógico. Dejamos el sistema preparado lo suficiente para encarar el próximo Milestone.
