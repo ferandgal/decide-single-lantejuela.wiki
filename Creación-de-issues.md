@@ -9,3 +9,5 @@ Cuando se haya creado la issue correspondiente, se le añadirá los siguientes e
 * Labels, según la finalidad de dicha tarea se añadirán unas u otras. Siempre debe aparecer una etiqueta de prioridad [`<high priority>`,` <medium priority>`, `<low priority>`] y la etiqueta de finalidad [`<conf>`, `<bug>`, `<documentation>`, `<feature>`, `<fix>`, `<change request>`].
 * Si se comienza a trabajar en la issue se moverá a la columna "In progress" del tablero, si se ha terminado y se debe revisar se moverá a la columna "In review" y cuando haya finalizado su revisión se moverá a la columna "Done".
 
+*Nota: debido al fallo del tablon por uno de los integrantes se han pasado a gestionar las issues directamente a través del apartado issues de github.
+
