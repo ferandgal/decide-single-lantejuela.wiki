@@ -118,7 +118,7 @@ De nuevo otra reunión rutinaria que realizamos cada Miércoles. No ha tenido un
 ## DETALLES:
 En la reunión de hoy hemos recogido algunos de los conflictos que teníamos en cuanto a votaciones, modelos y gráficas sobre las que estamos trabajando. Cabe destacar también un error en actions seguramente debido a no hacer el migrate en orden el orden lógico. Dejamos el sistema preparado lo suficiente para encarar el próximo Milestone.
 
-# REUNIÓN 008 EVOLUCIÓN Y GESTIÓN DE LA CONFIGURACIÓN
+# REUNIÓN 009 EVOLUCIÓN Y GESTIÓN DE LA CONFIGURACIÓN
 
 ## FECHA: Jueves, 15 de Diciembre de 2022
 
